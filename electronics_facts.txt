@@ -1,0 +1,24 @@
+Electronics Facts
+
+1.  A resistor limits the flow of electric current.
+2.  A capacitor stores electrical energy in an electric field.
+3.  An inductor stores energy in a magnetic field.
+4.  A diode allows current to flow in only one direction.
+5.  An LED is a Light Emitting Diode.
+6.  A transistor is used as a switch and an amplifier.
+7.  An integrated circuit (IC) contains thousands or millions of
+    transistors.
+8.  Ohm’s Law: V = I × R.
+9.  Power is calculated as P = V × I.
+10. AC (Alternating Current) changes direction periodically.
+11. DC (Direct Current) flows in one direction.
+12. A multimeter measures voltage, current, and resistance.
+13. A fuse protects circuits from excessive current.
+14. A battery converts chemical energy into electrical energy.
+15. A transformer changes AC voltage levels.
+16. PCB stands for Printed Circuit Board.
+17. MOSFETs are widely used in power electronics.
+18. Sensors detect physical changes such as temperature, light, or
+    pressure.
+19. Microcontrollers control embedded electronic systems.
+20. Soldering is used to join electronic components permanently.
